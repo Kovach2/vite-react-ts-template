@@ -1,0 +1,40 @@
+// Dm Sans
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    local('DM Sans Black'),
+    local('DMSans-Black'),
+    url('../assets/fonts/DMSans/DMSans_Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    local('DM Sans Bold'),
+    local('DMSans-Bold'),
+    url('../assets/fonts/DMSans/DMSans_Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    local('DM Sans Medium'),
+    local('DMSans-Medium'),
+    url('../assets/fonts/DMSans/DMSans_Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    local('DM Sans Regular'),
+    local('DMSans-Regular'),
+    url('../assets/fonts/DMSans/DMSans_Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}

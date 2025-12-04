@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.vite/
+.turbo/
+.tmp/
+temp/
+out/
+.storybook/
+storybook-static/
+public/
+**/*.min.css
+**/*.min.scss
+

@@ -1,0 +1,8 @@
+@use '@themes/colors.scss' as colors;
+
+.footer {
+  background-color: colors.$black;
+  color: colors.$white;
+  padding: 20px;
+  text-align: center;
+}
